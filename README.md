@@ -75,7 +75,6 @@ A university platform for managing student registration, enrollment workflows, a
 * Student information
 * Responsive administrative interfaces
 
-**Technologies:** Angular • TypeScript • ASP.NET MVC • SQL Server
 
 ---
 
@@ -93,7 +92,6 @@ A web-based HR system designed to manage employee-related operations and workflo
 * Administrative dashboards
 * RESTful API integration
 
-**Technologies:** Angular • TypeScript • ASP.NET MVC • SQL Server
 
 ---
 
@@ -111,7 +109,6 @@ A business management system focused on inventory tracking and warehouse operati
 * Supply management
 * Business workflows
 
-**Technologies:** Angular • TypeScript • ASP.NET MVC • SQL Server
 
 ---
 
@@ -129,7 +126,6 @@ A digital platform for managing and searching academic research, theses, and dis
 * Document management
 * Search functionality
 
-**Technologies:** Angular • TypeScript • ASP.NET MVC • SQL Server
 
 ---
 
